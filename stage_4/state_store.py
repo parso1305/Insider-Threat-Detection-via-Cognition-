@@ -45,10 +45,36 @@ class UserState:
     current_phase: str = "BENIGN_BASELINE"
     phase_history: deque = field(default_factory=lambda: deque(maxlen=20))
     inference_count: int = 0
+    window_buffer: list = field(default_factory=list)
+    window_start_time: float = 0.0
     
-    def add_observation(self, observation: np.ndarray, event_timestamp: float):
-        """Add new observation to user's buffer."""
-        self.observation_buffer.append(observation)
+    def aggregate_window(self, events):
+        arr = np.array(events)
+        mean = np.mean(arr, axis=0)
+        max_val = np.max(arr, axis=0)
+        std = np.std(arr, axis=0)
+        return np.concatenate([mean, max_val, std])
+    
+    def add_observation(self, observation: np.ndarray, event_timestamp: float, window_size: float = 300.0, min_events: int = 3):
+        """Add new observation to user's buffer with time-based windowing."""
+        if not self.window_buffer:
+            self.window_start_time = event_timestamp
+            
+        self.window_buffer.append(observation)
+        
+        if event_timestamp - self.window_start_time >= window_size:
+            if len(self.window_buffer) >= min_events:
+                aggregated_obs = self.aggregate_window(self.window_buffer)
+                self.observation_buffer.append(aggregated_obs)
+                logger.info(f"Window ready: {len(self.window_buffer)} events aggregated")
+                logger.info(f"Aggregated {len(self.window_buffer)} events → 1 observation")
+                logger.info(f"User={self.user_id} | Aggregated observation count={len(self.window_buffer)}")
+                
+                self.window_buffer.clear()
+                self.window_start_time = event_timestamp
+            else:
+                logger.debug(f"Window time exceeded but events < {min_events}. Keeping buffer for {self.user_id}")
+            
         self.last_seen_wall_clock = time.time()  # Use wall-clock time for expiry
     
     def get_observations(self) -> List[np.ndarray]:

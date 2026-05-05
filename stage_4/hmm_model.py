@@ -53,33 +53,44 @@ class HMMParameters:
     
     # Transition matrix (A) - conservative escalation
     TRANSITION_MATRIX = np.array([
-        [0.95, 0.05, 0.00, 0.00, 0.00],  # S0 → [S0, S1, S2, S3, S4]
-        [0.10, 0.85, 0.05, 0.00, 0.00],  # S1 → 
-        [0.05, 0.10, 0.80, 0.05, 0.00],  # S2 →
-        [0.00, 0.05, 0.10, 0.80, 0.05],  # S3 →
-        [0.00, 0.00, 0.05, 0.10, 0.85]   # S4 →
+        [0.90, 0.10, 0.00, 0.00, 0.00],
+        [0.10, 0.75, 0.15, 0.00, 0.00],
+        [0.05, 0.10, 0.75, 0.10, 0.00],
+        [0.00, 0.05, 0.15, 0.70, 0.10],
+        [0.00, 0.00, 0.05, 0.15, 0.80],
     ])
     
-    # Emission parameters (μ) - initial alignment with observations
+    # 24D Emission means (mean, max, std)
     EMISSION_MEANS = np.array([
-        # S0 (BENIGN_BASELINE)
-        [0.02, 0.90, 0.03, 0.00, 0.45, 0.00, 0.45, 0.02],
+        # S0: low K/E/R/I/P, high U
+        [0.05, 0.95, 0.05, 0.05, 0.10, 0.05, 0.05, 0.05] + 
+        [0.10, 1.00, 0.10, 0.10, 0.15, 0.10, 0.10, 0.10] + 
+        [0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05],
         
-        # S1 (EXPLORATORY)  
-        [0.06, 0.80, 0.07, 0.00, 0.47, 0.00, 0.47, 0.07],
+        # S1: slightly higher K/E
+        [0.20, 0.80, 0.20, 0.05, 0.15, 0.05, 0.05, 0.05] + 
+        [0.25, 0.90, 0.25, 0.10, 0.20, 0.10, 0.10, 0.10] + 
+        [0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05],
         
-        # S2 (RECON) - trend: K↑, U↓, E↑, C↑, I↑, P↑
-        [0.15, 0.60, 0.15, 0.05, 0.55, 0.05, 0.55, 0.15],
+        # S2: moderate K/E/C/I
+        [0.40, 0.60, 0.40, 0.10, 0.40, 0.10, 0.40, 0.10] + 
+        [0.50, 0.70, 0.50, 0.20, 0.50, 0.20, 0.50, 0.20] + 
+        [0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05],
         
-        # S3 (PREPARATION) - U very low, G rising, P high
-        [0.25, 0.40, 0.25, 0.10, 0.65, 0.10, 0.65, 0.25],
+        # S3: high G/P/I
+        [0.40, 0.30, 0.40, 0.30, 0.40, 0.80, 0.80, 0.80] + 
+        [0.50, 0.40, 0.50, 0.40, 0.50, 0.90, 0.90, 0.90] + 
+        [0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05],
         
-        # S4 (EXECUTION) - R high, G high, I high
-        [0.35, 0.20, 0.35, 0.20, 0.75, 0.20, 0.75, 0.35]
+        # S4: high R/I/C/K
+        [0.80, 0.10, 0.60, 0.90, 0.80, 0.80, 0.90, 0.80] + 
+        [0.90, 0.20, 0.70, 1.00, 0.90, 0.90, 1.00, 0.90] + 
+        [0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05]
     ])
     
-    # Emission covariance - diagonal, small values
-    EMISSION_COVARIANCE = np.diag([0.01, 0.02, 0.01, 0.01, 0.02, 0.01, 0.02, 0.01])
+    # Emission covariance - 24D diagonal
+    base_cov = [0.12, 0.15, 0.12, 0.12, 0.15, 0.12, 0.15, 0.12]
+    EMISSION_COVARIANCE = np.diag(base_cov * 3)
     
     @classmethod
     def get_state_index(cls, state: str) -> int:
@@ -109,6 +120,18 @@ class GaussianHMM:
         
         logger.info(f"Initialized Gaussian HMM with {len(self.params.STATES)} states")
         logger.info(f"Emission covariance diagonal: {np.diag(self.params.EMISSION_COVARIANCE)}")
+        
+    def update_emission_means(self, data_by_state: Dict[str, List[np.ndarray]]):
+        """
+        Update emission means using observed data.
+        """
+        for state, observations in data_by_state.items():
+            if not observations:
+                continue
+            idx = self.params.get_state_index(state)
+            new_mean = np.mean(observations, axis=0)
+            self.params.EMISSION_MEANS[idx] = new_mean
+            logger.info(f"Updated emission means for {state}")
     
     def _gaussian_log_pdf(self, observation: np.ndarray, mean: np.ndarray) -> float:
         """
@@ -137,6 +160,9 @@ class GaussianHMM:
         Returns:
             Array of log probabilities for each state
         """
+        # Normalize observation
+        observation = (observation - np.mean(observation)) / (np.std(observation) + 1e-6)
+        
         log_probs = np.zeros(len(self.params.STATES))
         
         for i, state_mean in enumerate(self.params.EMISSION_MEANS):

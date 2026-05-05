@@ -29,11 +29,17 @@ import time
 import threading
 import logging
 import json
+import sys
+import os
 from typing import Dict, Any, List, Optional
 from dataclasses import dataclass
 
-from .inference import PhaseInference
-from .producer import PhaseProducer, ProducerConfig
+# Add parent directory to path for imports when run directly
+if __name__ == "__main__":
+    sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+from stage_4.inference import PhaseInference
+from stage_4.producer import PhaseProducer, ProducerConfig
 
 # Kafka imports
 try:

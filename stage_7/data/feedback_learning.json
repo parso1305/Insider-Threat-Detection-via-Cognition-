@@ -1,0 +1,1199 @@
+{
+  "version": 29,
+  "last_updated": 1777892301.43757,
+  "factor_weights": {
+    "weights": {
+      "K": 0.25,
+      "U": 0.2,
+      "I": 0.2,
+      "R": 0.15,
+      "P": 0.1,
+      "T": 0.1
+    },
+    "version": 29,
+    "timestamp": 1777892301.4373903,
+    "update_count": 89
+  },
+  "risk_thresholds": {
+    "watchlist_min": 30.0,
+    "suspicious_min": 60.0,
+    "critical_min": 80.0
+  },
+  "role_baselines": {
+    "admin": {
+      "base_risk": 0.3,
+      "weight_multiplier": 1.2
+    },
+    "developer": {
+      "base_risk": 0.2,
+      "weight_multiplier": 1.0
+    },
+    "analyst": {
+      "base_risk": 0.15,
+      "weight_multiplier": 0.9
+    },
+    "user": {
+      "base_risk": 0.1,
+      "weight_multiplier": 0.8
+    }
+  },
+  "learning_updates": [
+    {
+      "update_id": "WEIGHT_UPDATE_1777746882",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777746882.3540592,
+      "version": 2,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 60.95
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777747300",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777747300.3154984,
+      "version": 2,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 67.85
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777747303",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777747303.7976341,
+      "version": 3,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 70.1
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777747372",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777747372.0342083,
+      "version": 3,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 68.72
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777747385",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777747385.040841,
+      "version": 3,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 78.72
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777747403",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777747403.0515141,
+      "version": 3,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 71.88
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777747715",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777747715.020413,
+      "version": 3,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 68.68
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777747935",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777747935.3827186,
+      "version": 4,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 71.46000000000001
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777754747",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777754747.85357,
+      "version": 5,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 63.54
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777754751",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777754751.2280016,
+      "version": 6,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 61.06
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777754786",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777754786.7706547,
+      "version": 6,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 71.22999999999999
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777754818",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777754818.4135406,
+      "version": 6,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 68.83
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777754856",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777754856.420053,
+      "version": 6,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 63.59
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777755162",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777755162.9876297,
+      "version": 6,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 70.49000000000001
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777755508",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777755508.159531,
+      "version": 7,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 70.99000000000001
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777755721",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777755721.557028,
+      "version": 8,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 60.7
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777755774",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777755774.1683419,
+      "version": 8,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 63.83
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777755979",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777755979.7275474,
+      "version": 8,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 63.63
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777756073",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777756073.1886015,
+      "version": 9,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 60.45
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777756088",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777756088.9467459,
+      "version": 9,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 70.7
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777756093",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777756093.6211636,
+      "version": 9,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 70.2
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777756357",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777756357.8747146,
+      "version": 9,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 60.59
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777756381",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777756381.247455,
+      "version": 10,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 70.34
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777756952",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777756952.9326286,
+      "version": 10,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 71.08
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777757234",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777757234.6318953,
+      "version": 11,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 62.91
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777757590",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777757590.2744858,
+      "version": 11,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 61.72
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777757815",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777757815.1450438,
+      "version": 12,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 66.15
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777757868",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777757868.098866,
+      "version": 12,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 64.57
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777758220",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777758220.6535811,
+      "version": 12,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 64.63
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777758394",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777758394.4215474,
+      "version": 13,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 61.89
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777758476",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777758476.722245,
+      "version": 13,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 60.72
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777769915",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777769915.4262943,
+      "version": 13,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 60.23
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777769934",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777769934.3688662,
+      "version": 14,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 60.65
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777770075",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777770075.6373827,
+      "version": 14,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 60.3
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777770085",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777770085.233879,
+      "version": 14,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 60.18
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777770090",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777770090.4893947,
+      "version": 14,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 60.04
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777770107",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777770107.978467,
+      "version": 14,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 60.32
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777770120",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777770120.528201,
+      "version": 14,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 60.13
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777770122",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777770122.6443238,
+      "version": 14,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 60.2
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777770123",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777770123.696849,
+      "version": 14,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 60.23
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777770140",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777770140.5619254,
+      "version": 14,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 60.53
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777770145",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777770145.9203095,
+      "version": 14,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 60.55
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777770310",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777770310.5640838,
+      "version": 15,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 60.65
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777770313",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777770313.5802345,
+      "version": 15,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 60.25
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777770457",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777770457.5353928,
+      "version": 15,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 60.55
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777771998",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777771998.5019932,
+      "version": 15,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 65.0
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777772340",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777772340.3072476,
+      "version": 16,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 66.15
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777786927",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777786927.0811372,
+      "version": 17,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 60.5
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777786946",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777786946.0337105,
+      "version": 18,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 60.34
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777786948",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777786948.8379734,
+      "version": 18,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 60.32
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777786955",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777786955.116066,
+      "version": 18,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 60.15
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777786955",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777786955.4462976,
+      "version": 18,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 60.04
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777786972",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777786972.868261,
+      "version": 18,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 60.11
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777786980",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777786980.109313,
+      "version": 18,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 60.49
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777787294",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777787294.4429247,
+      "version": 18,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 60.63
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777787354",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777787354.5188704,
+      "version": 19,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 60.07
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777876532",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777876532.6106696,
+      "version": 20,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 62.46
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777876551",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777876551.110378,
+      "version": 20,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 74.49
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777876977",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777876977.8228698,
+      "version": 20,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 63.67
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777887411",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777887411.042562,
+      "version": 21,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 61.0
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777887572",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777887572.203169,
+      "version": 22,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 70.95
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777887573",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777887573.745006,
+      "version": 22,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 71.03999999999999
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777887627",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777887627.1737607,
+      "version": 22,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 63.53
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777887652",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777887652.393822,
+      "version": 22,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 63.08
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777887675",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777887675.277586,
+      "version": 22,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 67.15
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777887831",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777887831.360786,
+      "version": 22,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 60.74
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777887938",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777887938.5145195,
+      "version": 23,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 67.24000000000001
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777887952",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777887952.3982358,
+      "version": 23,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 64.47999999999999
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777888195",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777888195.4085174,
+      "version": 23,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 68.16
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777888220",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777888220.6082659,
+      "version": 24,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 63.92
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777888294",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777888294.4514875,
+      "version": 24,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 67.66
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777888582",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777888582.5749238,
+      "version": 24,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 70.22999999999999
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777888601",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777888601.4972842,
+      "version": 25,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 66.45
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777890269",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777890269.7576966,
+      "version": 26,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 61.55
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777890270",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777890270.0944521,
+      "version": 26,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 73.06
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777890602",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777890602.9961803,
+      "version": 26,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 62.76
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777890680",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777890680.7434206,
+      "version": 27,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 68.21000000000001
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777890744",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777890744.054008,
+      "version": 27,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 74.41
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777890757",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777890757.044196,
+      "version": 27,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 79.0
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777890768",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777890768.214935,
+      "version": 27,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 68.06
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777890775",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777890775.4249287,
+      "version": 27,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 62.03
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777890795",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777890795.4800482,
+      "version": 27,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 72.38
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777891429",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777891429.4178658,
+      "version": 27,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 69.47
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777891646",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777891646.9420586,
+      "version": 28,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 60.36
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777891700",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777891700.034145,
+      "version": 28,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 60.45
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777891732",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777891732.8035908,
+      "version": 28,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 71.8
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777891994",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777891994.7430606,
+      "version": 29,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 67.82
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777892014",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777892014.7989433,
+      "version": 29,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 65.07
+      },
+      "confidence": 0.8,
+      "applied": true
+    },
+    {
+      "update_id": "WEIGHT_UPDATE_1777892301",
+      "update_type": "weight_adjustment",
+      "timestamp": 1777892301.4373903,
+      "version": 29,
+      "description": "Increase weights for confirmed threat factors: []",
+      "changes": {
+        "weight_adjustments": {},
+        "risk_score": 68.34
+      },
+      "confidence": 0.8,
+      "applied": true
+    }
+  ]
+}

@@ -32,9 +32,15 @@ import numpy as np
 from typing import Dict, List, Tuple, Optional, Any
 import time
 import logging
+import sys
+import os
 
-from .hmm_model import GaussianHMM
-from .state_store import PerUserStateStore, UserState
+# Add parent directory to path for imports when run directly
+if __name__ == "__main__":
+    sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+from stage_4.hmm_model import GaussianHMM
+from stage_4.state_store import PerUserStateStore, UserState
 
 logger = logging.getLogger(__name__)
 
@@ -90,10 +96,29 @@ class PhaseInference:
         
         # Run HMM inference on user's observation sequence
         observations = user_state.get_observations()
+        logger.info(f"Observation vector: {observations[-1]}")
         phase_probs, log_likelihood = self.hmm.infer_current_state(observations)
         
-        # Get most likely phase
-        current_phase = max(phase_probs, key=phase_probs.get)
+        # Confidence gating
+        max_prob = max(phase_probs.values()) if phase_probs else 0.0
+        
+        if max_prob < 0.4:
+            # Fallback to previous phase if confidence is too low
+            current_phase = user_state.current_phase
+            logger.debug(f"Low confidence ({max_prob:.2f}), reusing previous phase: {current_phase}")
+        else:
+            # Get most likely phase using Viterbi with optional smoothing
+            path, _ = self.hmm.viterbi_path(observations)
+            if len(path) >= 5:
+                recent_states = path[-5:]
+                # Majority vote
+                current_state_idx = max(set(recent_states), key=recent_states.count)
+            elif len(path) > 0:
+                current_state_idx = path[-1]
+            else:
+                current_state_idx = 0
+                
+            current_phase = self.hmm.params.get_state_name(current_state_idx)
         
         # Update user state
         user_state.update_phase(current_phase, log_likelihood)
