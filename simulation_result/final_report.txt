@@ -1,0 +1,135 @@
+==== FINAL INSIDER THREAT REPORT (Risk > 70) ====
+
+--- User 1: AJM0772 ---
+Case ID: CASE_AJM0772_1777754786_fc0fffc0
+Verdict: CONFIRMED (insider_threat)
+Severity: HIGH
+Confidence: 0.943
+
+Risk Details:
+- Risk Score: 71.22999999999999
+- Risk Band: SUSPICIOUS
+- Top Factors: Intent: 0.175, Temporal: 0.1, Persistence: 0.012
+- Timeline Events: 10
+
+Decision Reasoning:
+- Evidence Summary: Policy rule 'High Risk Insider Threat' matched. Risk score: 71.2, Top factors: Intent: 0.175, Temporal: 0.1, Persistence: 0.012 | Risk Score: 71.2 | Top Factors: Intent: 0.175, Temporal: 0.1, Persistence: 0.012 | Timeline Events: 10 | Recent Events: behavioral_anomaly, behavioral_anomaly, behavioral_anomaly | Decision Source: policy_based | Verdict: CONFIRMED | Classification: insider_threat
+- Decision Source: policy_based
+- Auditor Notes: Automated decision based on rule: High Risk Insider Threat
+
+----------------------------------------
+
+--- User 2: SRM0773 ---
+Case ID: CASE_SRM0773_1777755162_98f2f54f
+Verdict: CONFIRMED (insider_threat)
+Severity: HIGH
+Confidence: 0.935
+
+Risk Details:
+- Risk Score: 70.49000000000001
+- Risk Band: SUSPICIOUS
+- Top Factors: Intent: 0.163, Temporal: 0.1, Persistence: 0.015
+- Timeline Events: 10
+
+Decision Reasoning:
+- Evidence Summary: Policy rule 'High Risk Insider Threat' matched. Risk score: 70.5, Top factors: Intent: 0.163, Temporal: 0.1, Persistence: 0.015 | Risk Score: 70.5 | Top Factors: Intent: 0.163, Temporal: 0.1, Persistence: 0.015 | Timeline Events: 10 | Recent Events: behavioral_anomaly, behavioral_anomaly, behavioral_anomaly | Decision Source: policy_based | Verdict: CONFIRMED | Classification: insider_threat
+- Decision Source: policy_based
+- Auditor Notes: Automated decision based on rule: High Risk Insider Threat
+
+----------------------------------------
+
+--- User 3: MCR0735 ---
+Case ID: CASE_MCR0735_1777755508_a4daf52c
+Verdict: CONFIRMED (insider_threat)
+Severity: HIGH
+Confidence: 0.94
+
+Risk Details:
+- Risk Score: 70.99000000000001
+- Risk Band: SUSPICIOUS
+- Top Factors: Intent: 0.179, Temporal: 0.1, Persistence: 0.003
+- Timeline Events: 10
+
+Decision Reasoning:
+- Evidence Summary: Policy rule 'High Risk Insider Threat' matched. Risk score: 71.0, Top factors: Intent: 0.179, Temporal: 0.1, Persistence: 0.003 | Risk Score: 71.0 | Top Factors: Intent: 0.179, Temporal: 0.1, Persistence: 0.003 | Timeline Events: 10 | Recent Events: behavioral_anomaly, behavioral_anomaly, behavioral_anomaly | Decision Source: policy_based | Verdict: CONFIRMED | Classification: insider_threat
+- Decision Source: policy_based
+- Auditor Notes: Automated decision based on rule: High Risk Insider Threat
+
+----------------------------------------
+
+--- User 4: OKC0525 ---
+Case ID: CASE_OKC0525_1777756088_6c8192c3
+Verdict: CONFIRMED (insider_threat)
+Severity: HIGH
+Confidence: 0.937
+
+Risk Details:
+- Risk Score: 70.7
+- Risk Band: SUSPICIOUS
+- Top Factors: Intent: 0.163, Temporal: 0.1, Persistence: 0.017
+- Timeline Events: 10
+
+Decision Reasoning:
+- Evidence Summary: Policy rule 'High Risk Insider Threat' matched. Risk score: 70.7, Top factors: Intent: 0.163, Temporal: 0.1, Persistence: 0.017 | Risk Score: 70.7 | Top Factors: Intent: 0.163, Temporal: 0.1, Persistence: 0.017 | Timeline Events: 10 | Recent Events: behavioral_anomaly, behavioral_anomaly, behavioral_anomaly | Decision Source: policy_based | Verdict: CONFIRMED | Classification: insider_threat
+- Decision Source: policy_based
+- Auditor Notes: Automated decision based on rule: High Risk Insider Threat
+
+----------------------------------------
+
+--- User 5: RRB0952 ---
+Case ID: CASE_RRB0952_1777756093_d8daba25
+Verdict: CONFIRMED (insider_threat)
+Severity: HIGH
+Confidence: 0.932
+
+Risk Details:
+- Risk Score: 70.2
+- Risk Band: SUSPICIOUS
+- Top Factors: Intent: 0.133, Temporal: 0.1, Persistence: 0.003
+- Timeline Events: 10
+
+Decision Reasoning:
+- Evidence Summary: Policy rule 'High Risk Insider Threat' matched. Risk score: 70.2, Top factors: Intent: 0.133, Temporal: 0.1, Persistence: 0.003 | Risk Score: 70.2 | Top Factors: Intent: 0.133, Temporal: 0.1, Persistence: 0.003 | Timeline Events: 10 | Recent Events: behavioral_anomaly, behavioral_anomaly, behavioral_anomaly | Decision Source: policy_based | Verdict: CONFIRMED | Classification: insider_threat
+- Decision Source: policy_based
+- Auditor Notes: Automated decision based on rule: High Risk Insider Threat
+
+----------------------------------------
+
+--- User 6: NPH0533 ---
+Case ID: CASE_NPH0533_1777756381_4fd771ed
+Verdict: CONFIRMED (insider_threat)
+Severity: HIGH
+Confidence: 0.934
+
+Risk Details:
+- Risk Score: 70.34
+- Risk Band: SUSPICIOUS
+- Top Factors: Intent: 0.167, Temporal: 0.1, Persistence: 0.007
+- Timeline Events: 10
+
+Decision Reasoning:
+- Evidence Summary: Policy rule 'High Risk Insider Threat' matched. Risk score: 70.3, Top factors: Intent: 0.167, Temporal: 0.1, Persistence: 0.007 | Risk Score: 70.3 | Top Factors: Intent: 0.167, Temporal: 0.1, Persistence: 0.007 | Timeline Events: 10 | Recent Events: behavioral_anomaly, behavioral_anomaly, behavioral_anomaly | Decision Source: policy_based | Verdict: CONFIRMED | Classification: insider_threat
+- Decision Source: policy_based
+- Auditor Notes: Automated decision based on rule: High Risk Insider Threat
+
+----------------------------------------
+
+--- User 7: OAP0953 ---
+Case ID: CASE_OAP0953_1777756952_3f7c58bb
+Verdict: CONFIRMED (insider_threat)
+Severity: HIGH
+Confidence: 0.941
+
+Risk Details:
+- Risk Score: 71.08
+- Risk Band: SUSPICIOUS
+- Top Factors: Intent: 0.196, Temporal: 0.1, Persistence: 0.013
+- Timeline Events: 10
+
+Decision Reasoning:
+- Evidence Summary: Policy rule 'High Risk Insider Threat' matched. Risk score: 71.1, Top factors: Intent: 0.196, Temporal: 0.1, Persistence: 0.013 | Risk Score: 71.1 | Top Factors: Intent: 0.196, Temporal: 0.1, Persistence: 0.013 | Timeline Events: 10 | Recent Events: behavioral_anomaly, behavioral_anomaly, behavioral_anomaly | Decision Source: policy_based | Verdict: CONFIRMED | Classification: insider_threat
+- Decision Source: policy_based
+- Auditor Notes: Automated decision based on rule: High Risk Insider Threat
+
+----------------------------------------
+
